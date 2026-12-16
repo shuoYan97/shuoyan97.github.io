@@ -220,6 +220,9 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  # Temporarily hide the blog. Remove the next two entries to publish it again.
+  - _pages/blog.md
+  - _posts/
   - purgecss.config.js
   - README.md
   - readme_preview/
