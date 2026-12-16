@@ -16,15 +16,17 @@ cv:
     Education:
       - institution: The University of Texas at Dallas
         location: Richardson, TX
+        area: Data Science and Statistics
+        studyType: Ph.D. (expected May 2029)
+        start_date: 2026
+        end_date: Present
+
+      - institution: The University of Texas at Dallas
+        location: Richardson, TX
         area: Computer Science
-        studyType: PhD
-        start_date: 2024
-        end_date:
-        # score: ""
-        # courses: "Theory of Relativity"
-        # highlights:
-        #   - Description 1.
-        #   - Description 2.
+        studyType: Doctoral Studies
+        start_date: "2024-08"
+        end_date: "2026-08"
 
       - institution: Purdue University
         location: West Lafayette, IN
@@ -41,6 +43,24 @@ cv:
         end_date: 2019
 
     Experience:
+      - company: The University of Texas at Dallas
+        position: Research Assistant
+        location: Richardson, TX
+        start_date: "2026-02"
+        end_date: Present
+        highlights:
+          - Investigating how models learn different reasoning tasks and how to allocate training data across tasks in multi-task reinforcement learning with verifiable rewards (RLVR).
+          - Reproduced LLM unlearning methods and evaluation pipelines to study how forgetting targeted information affects retention of other knowledge.
+          - Developed IO-BENCH, a benchmark of 155 industrial organization problems. Built an LLM-assisted pipeline to construct the benchmark and evaluated 10 LLMs using rule-based grading.
+
+      - company: The University of Texas at Dallas
+        position: Research Assistant
+        location: Richardson, TX
+        start_date: "2024-09"
+        end_date: "2025-09"
+        highlights:
+          - Created [LMR-Bench](https://aclanthology.org/2025.emnlp-main.314/) to evaluate how well coding agents reproduce NLP research methods. Analyzed implementation errors to identify common failure modes.
+
       - company: The Chinese University of Hong Kong, Shenzhen
         position: Research Assistant
         location: Shenzhen, China
